@@ -1,9 +1,93 @@
 // Coffee data array
 // Ordered newest to oldest — to add a new coffee, insert at the top with the next id number.
 const coffees = [
-    // ── ADD NEW COFFEES HERE (next id: coffee47) ──
+    // ── ADD NEW COFFEES HERE (next id: coffee52) ──
+
+    // ── 2026-11 ──
+    {
+        id: 'coffee51',
+        name: 'BaoLian',
+        fullName: 'Pulse N Pause - BaoLian 宝莲',
+        roaster: 'Pulse N Pause Coffee',
+        roasterUrl: 'https://pulsenpause.com/',
+        image: 'coffee/26_11_pulsenpause_baolian.png',
+        details: {
+            'Tasting Notes': 'Peach, Lychee, Osmanthus, Oolong Tea',
+            'Origin': 'China',
+            'Region': 'Yunnan',
+            'Producer': 'Yi Nian Yi Su Collective (Luo Yuan Chen)',
+            'Varietal': 'Catimor',
+            'Process': 'Yeast Fermentation Washed',
+            'Altitude': '1,500-1,600 meters',
+            'Roast': 'Light'
+        }
+    },
+    {
+        id: 'coffee50',
+        name: 'Kerehaklu Lychee Niche',
+        fullName: 'Brandywine - Kerehaklu Lychee Niche',
+        roaster: 'Brandywine Coffee Roasters',
+        roasterUrl: 'https://brandywinecoffeeroasters.com/',
+        image: 'coffee/26_11_brandywine_kerehaklu.png',
+        details: {
+            'Tasting Notes': 'Vanilla, Floral, White Peach',
+            'Origin': 'India',
+            'Producer': 'Ajoy and Pranoy Thipaiah',
+            'Farm': 'Kerehaklu',
+            'Lot': 'Selection 10',
+            'Process': 'Barrel Fermentation with Lychee Starter Culture'
+        }
+    },
+    {
+        id: 'coffee49',
+        name: 'Finca Milan Melona',
+        fullName: 'Hatch - Finca Milan Melona',
+        roaster: 'Hatch Coffee',
+        roasterUrl: 'https://hatchcrafted.com/',
+        image: 'coffee/26_11_hatch_melona.png',
+        details: {
+            'Tasting Notes': 'Melona, Honeydew, Cantaloupe, Brown Sugar',
+            'Origin': 'Colombia',
+            'Farm': 'Finca Milan',
+            'Producer': 'Julio Madrid and Andres Quinceno',
+            'Varietal': 'Caturra',
+            'Process': 'Nitrogen-Injected Bioreactor with Yeast and Watermelon Must'
+        }
+    },
 
     // ── 2026-10 ──
+    {
+        id: 'coffee48',
+        name: 'Didier Pajoy Pink Bourbon',
+        fullName: 'Subtext - Didier Pajoy Washed Pink Bourbon',
+        roaster: 'Subtext Coffee',
+        roasterUrl: 'https://www.subtext.coffee/',
+        image: 'coffee/26_10_subtext_didier_pajoy.png',
+        details: {
+            'Tasting Notes': 'White Cherry, Yuzu, Floral',
+            'Origin': 'Colombia',
+            'Producer': 'Didier Pajoy',
+            'Varietal': 'Pink Bourbon',
+            'Process': 'Washed'
+        }
+    },
+    {
+        id: 'coffee47',
+        name: 'Lucky Cherry',
+        fullName: 'DAK - Lucky Cherry 7th Anniversary',
+        roaster: 'DAK Coffee Roasters',
+        roasterUrl: 'https://www.dakcoffeeroasters.com/',
+        image: 'coffee/26_10_dak_lucky_cherry.png',
+        details: {
+            'Tasting Notes': 'Rum, Red Grapes, Blood Orange, Black Cherry',
+            'Origin': 'Indonesia',
+            'Region': 'Bali, Kintamani',
+            'Producer': 'Kanggo / Heqa',
+            'Varietal': 'Cobra',
+            'Process': 'Nitrogen-Flushed Anaerobic Natural',
+            'Altitude': '1,200-1,400 meters'
+        }
+    },
     {
         id: 'coffee46',
         name: 'Lychee Peach',
